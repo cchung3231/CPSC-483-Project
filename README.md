@@ -131,10 +131,16 @@ If the message appears without errors, your environment is ready.
 CPSC-483-Project/
 ├── Datasets/
 │   └── pima-indians-diabetes-resampled.csv
+├── results/
+│   └── david_logistic_regression
+    └──logistic_regression
 ├── .gitignore
 ├── README.md
 ├── requirements.txt
 └── exploratory_analysis.ipynb
+└── logistic_regression.ipynb
+└── preprocessing.py
+└── random_forest.ipynb
 ```
 
 The `.venv` folder is created locally during setup and should not be committed to GitHub.
