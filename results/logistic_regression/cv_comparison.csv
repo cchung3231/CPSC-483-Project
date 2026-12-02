@@ -1,0 +1,6 @@
+,Baseline CV,Tuned CV
+accuracy,0.765,0.738
+precision,0.715,0.615
+recall,0.546,0.682
+f1,0.615,0.645
+roc_auc,0.821,0.825
