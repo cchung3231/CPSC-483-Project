@@ -202,6 +202,9 @@ Review changes before committing.
 
 - David Ulloa
 - James Ubiadas
+- Chloe Chung
+- Abel Daniel
+- Sergio Rodriguez
 
 ---
 
